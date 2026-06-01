@@ -25,7 +25,7 @@ h1 {
 }
 </style>
 """, unsafe_allow_html=True)
-import face_recognition
+#import face_recognition
 
 # Smart Attendance Online App
 # Browser camera version using st.camera_input
